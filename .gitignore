@@ -35,3 +35,13 @@ plugshare_data_*.csv
 
 # Logs
 *.log
+
+# Traversal Reports (运行结果)
+traversal_report_*/
+screenshots/
+structure_analysis.json
+
+# Other runtime outputs
+*.xml
+*.html
+report/
